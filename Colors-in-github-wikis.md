@@ -1,8 +1,18 @@
+![alt text](https://epplussoftware.com/img/EPPlus-logo-small.jpg "Logo Title Text 1")
+
 $${\color{red}Red}$$
 
 $${\color{red}Yesss....}$$
 
 $${\color{purple}YEEEEESSSSSSS!!!}$$
 
-$\color{#D29922}\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize Warning}$ 
-$\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$
+$\color{#D29922}\textsf{\Large\&#8986;\kern{0.2cm}\normalsize You're out of time}$ 
+
+$\color{#8250df}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize ugh}$
+
+$\color{#8250df}\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize warning}$
+
+Interesting
+![IconIWant]( https://raw.githubusercontent.com/primer/octicons/15ea1e43510a55a5f77d4f4bc76f5033d6655997/icons/report-24.svg)
+
+$\color{#8250df}\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize }$
