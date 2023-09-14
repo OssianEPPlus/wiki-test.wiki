@@ -13,19 +13,21 @@ $${\color{red}Red}$$
 $${\color{red}Yesss....}$$
 
 $${\color{purple}YEEEEESSSSSSS!!!}$$
+| :exclamation:  Note that EPPlus 7 is currently released as a Beta   |
 
 $$\color{#D29922}\textsf{\Large\&#8986;\kern{0.2cm}\normalsize You're out of time}$$
+|-----------------------------------------|
+
+> ![IconIWant](https://raw.githubusercontent.com/primer/octicons/15ea1e43510a55a5f77d4f4bc76f5033d6655997/icons/report-24.svg)
+
+$$\color{#ff4545}\textsf{\Large\&#9432;\kern{0.2cm}\normalsize  Note that EPPlus 7 is currently released as a Beta}$$
+|-----------------------------------------|
 
 $\color{#8250df}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize}$
 
 $\color{#8250df}\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize warning}$
 
 $\color{#8250df}\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize stuff}$
-
-$$begin{array}{cc}
-  a & b
-  c & c
-end{array}$$
 
 [![](https://img.shields.io/badge/github-blue?style=for-the-badge)](https://github.com/hamzamohdzubair/redant)
 [![](https://img.shields.io/badge/book-blueviolet?style=for-the-badge)](https://hamzamohdzubair.github.io/redant/)
