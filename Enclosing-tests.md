@@ -48,5 +48,4 @@ $${\left( \right)}$$
 $$\enclose{circle}{something}$$
 
 
-$$\enclose{circle}{\Huge{&#9432;}\normalsize\textsf{\kern{0.2cm}{Below only available from Epplus 7.0 onwards}}}$$
-
+$$\color{#ff4545}\enclose{roundedbox}{\Huge{&#9432;}\normalsize\textsf{\kern{0.2cm}{Only works on firefox and safari}}}$$
