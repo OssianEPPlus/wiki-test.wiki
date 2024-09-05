@@ -48,4 +48,5 @@ $${\left( \right)}$$
 $$\enclose{circle}{something}$$
 
 
-$$\enclose{roundedbox}{\Huge{&#9432;}\normalsize\textsf{\kern{0.2cm}{Below only available from Epplus 7.0 onwards}}}$$
+$$\enclose{circle}{\Huge{&#9432;}\normalsize\textsf{\kern{0.2cm}{Below only available from Epplus 7.0 onwards}}}$$
+
